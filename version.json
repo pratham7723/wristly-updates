@@ -1,0 +1,7 @@
+{
+  "versionCode": 42,
+  "versionName": "3.12",
+  "notes": "Measure now pauses the ring and timer while the band is off your skin. Riding steps: rides Android reports late are now taken out too, and the card shows the last ride it noticed.",
+  "sha256": "c43acd8237a006c3e5881acc6569f2317b95bac7a23cdb8706ef0cdf89578d9a",
+  "url": "https://raw.githubusercontent.com/pratham7723/wristly-updates/main/Wristly.apk?v=42"
+}
