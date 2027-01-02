@@ -1,0 +1,7 @@
+{
+  "versionCode": 56,
+  "versionName": "3.26",
+  "notes": "Your band does not measure REM, so the sleep score no longer loses points for it, and REM is shown as not measured instead of 0 minutes.",
+  "sha256": "ecad2e1a7667b73193b93b7e1f26399e086f7055ae6949ac2633ebce1878db98",
+  "url": "https://raw.githubusercontent.com/pratham7723/wristly-updates/main/Wristly-56.apk"
+}
